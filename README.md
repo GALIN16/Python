@@ -27,6 +27,7 @@ conda create -n py311 python=3.11
 conda activate py311
 conda install -c conda-forge requests
 conda install -c conda-forge matplotlib
+```
 
 ## How to run the script
 
