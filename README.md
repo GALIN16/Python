@@ -2,7 +2,7 @@
 
 ## Description
 
-PDBExplorer is a Python program used to download, read, and analyse protein structure files (PDB files) from the RCSB Protein Data Bank.  
+PDB Explorer is a Python program used to download, read, and analyse protein structure files (PDB files) from the RCSB Protein Data Bank.  
 It allows users to view structure details, extract sequences, write FASTA files, modify chain IDs, and plot temperature factors.
 
 ## Features
