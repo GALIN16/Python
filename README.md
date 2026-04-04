@@ -1,4 +1,4 @@
-# 🧬 PDBExplorer
+# 🧬 PDB Explorer
 
 ## Description
 
